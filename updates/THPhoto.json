@@ -1,30 +1,30 @@
 {
- "ver": "4.5.0",
+ "ver": "4.5.1",
  "date": "27/12/2026",
- "notes": "• Cập nhật trực tuyến: tự báo khi có bản mới, bấm một nút là tự tải và cài\n• Kích hoạt / gia hạn / thu hồi bản quyền từ xa, gỡ key\n• Chưa kích hoạt vẫn chỉnh sửa được (chỉ không lưu / xuất được ảnh thành phẩm)",
- "size": 405102625,
- "sha256": "eac8a5aad1d8d53f96f88e401805664319ab953b84273c48d10551c47cbfb44c",
+ "notes": "• Đã có bản quyền thì ẩn hết phần kích hoạt cho gọn\n• Kích hoạt trực tuyến là cách chính; nhập key gập lại\n• Chưa kích hoạt vẫn chỉnh sửa được (chỉ không lưu / xuất được ảnh thành phẩm)\n• Cập nhật trực tuyến",
+ "size": 405081197,
+ "sha256": "38200213609585fab445bcc70099ff45107db11f4a37723169b6b754c7cbe881",
  "branch": "thphoto-ban",
  "parts": [
   {
-   "name": "THPhoto-Setup-4.5.0.exe.p00",
+   "name": "THPhoto-Setup-4.5.1.exe.p00",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.0.exe.p01",
+   "name": "THPhoto-Setup-4.5.1.exe.p01",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.0.exe.p02",
+   "name": "THPhoto-Setup-4.5.1.exe.p02",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.0.exe.p03",
+   "name": "THPhoto-Setup-4.5.1.exe.p03",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.0.exe.p04",
-   "size": 25102625
+   "name": "THPhoto-Setup-4.5.1.exe.p04",
+   "size": 25081197
   }
  ]
 }
