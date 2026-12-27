@@ -1,30 +1,30 @@
 {
- "ver": "4.5.2",
+ "ver": "4.5.3",
  "date": "27/12/2026",
  "notes": "",
- "size": 405139323,
- "sha256": "8e19ac9ca3f8c97ffdde1b48d646ba892b2e0de26938745d41c6cc38660fe1e5",
+ "size": 405389497,
+ "sha256": "c4649a5980dd8f9c3d0075549fda93629856f2ca471adaaebddc94cc03b0ef84",
  "branch": "thphoto-ban",
  "parts": [
   {
-   "name": "THPhoto-Setup-4.5.2.exe.p00",
+   "name": "THPhoto-Setup-4.5.3.exe.p00",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.2.exe.p01",
+   "name": "THPhoto-Setup-4.5.3.exe.p01",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.2.exe.p02",
+   "name": "THPhoto-Setup-4.5.3.exe.p02",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.2.exe.p03",
+   "name": "THPhoto-Setup-4.5.3.exe.p03",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.2.exe.p04",
-   "size": 25139323
+   "name": "THPhoto-Setup-4.5.3.exe.p04",
+   "size": 25389497
   }
  ]
 }
