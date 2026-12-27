@@ -1,30 +1,30 @@
 {
- "ver": "4.5.1",
+ "ver": "4.5.2",
  "date": "27/12/2026",
- "notes": "• Đã có bản quyền thì ẩn hết phần kích hoạt cho gọn\n• Kích hoạt trực tuyến là cách chính; nhập key gập lại\n• Chưa kích hoạt vẫn chỉnh sửa được (chỉ không lưu / xuất được ảnh thành phẩm)\n• Cập nhật trực tuyến",
- "size": 405081197,
- "sha256": "38200213609585fab445bcc70099ff45107db11f4a37723169b6b754c7cbe881",
+ "notes": "• Nút Lưu / Xuất chuyển màu xám khi chưa có bản quyền, bấm vào sẽ hướng dẫn mua bản quyền\n• Có bản quyền hiện màu xanh lá, chưa có hiện màu đỏ\n• Cập nhật tự động có hộp hiện tiến độ, cập nhật xong báo màu xanh lá",
+ "size": 405139323,
+ "sha256": "8e19ac9ca3f8c97ffdde1b48d646ba892b2e0de26938745d41c6cc38660fe1e5",
  "branch": "thphoto-ban",
  "parts": [
   {
-   "name": "THPhoto-Setup-4.5.1.exe.p00",
+   "name": "THPhoto-Setup-4.5.2.exe.p00",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.1.exe.p01",
+   "name": "THPhoto-Setup-4.5.2.exe.p01",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.1.exe.p02",
+   "name": "THPhoto-Setup-4.5.2.exe.p02",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.1.exe.p03",
+   "name": "THPhoto-Setup-4.5.2.exe.p03",
    "size": 95000000
   },
   {
-   "name": "THPhoto-Setup-4.5.1.exe.p04",
-   "size": 25081197
+   "name": "THPhoto-Setup-4.5.2.exe.p04",
+   "size": 25139323
   }
  ]
 }
