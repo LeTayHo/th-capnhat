@@ -1,0 +1,30 @@
+{
+ "ver": "4.5.0",
+ "date": "27/12/2026",
+ "notes": "• Cập nhật trực tuyến: tự báo khi có bản mới, bấm một nút là tự tải và cài\n• Kích hoạt / gia hạn / thu hồi bản quyền từ xa, gỡ key\n• Chưa kích hoạt vẫn chỉnh sửa được (chỉ không lưu / xuất được ảnh thành phẩm)",
+ "size": 405102625,
+ "sha256": "eac8a5aad1d8d53f96f88e401805664319ab953b84273c48d10551c47cbfb44c",
+ "branch": "thphoto-ban",
+ "parts": [
+  {
+   "name": "THPhoto-Setup-4.5.0.exe.p00",
+   "size": 95000000
+  },
+  {
+   "name": "THPhoto-Setup-4.5.0.exe.p01",
+   "size": 95000000
+  },
+  {
+   "name": "THPhoto-Setup-4.5.0.exe.p02",
+   "size": 95000000
+  },
+  {
+   "name": "THPhoto-Setup-4.5.0.exe.p03",
+   "size": 95000000
+  },
+  {
+   "name": "THPhoto-Setup-4.5.0.exe.p04",
+   "size": 25102625
+  }
+ ]
+}
