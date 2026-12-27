@@ -1,22 +1,22 @@
 {
- "ver": "2.6.0",
+ "ver": "2.6.1",
  "date": "27/12/2026",
- "notes": "• Cập nhật trực tuyến: phần mềm tự báo khi có bản mới, bấm một nút là tự tải và cài\n• Tab Bản quyền riêng ở màn hình chính\n• Gỡ key có hiệu lực ngay\n• Kích hoạt / gia hạn / thu hồi bản quyền từ xa\n• Hết ô đen trên các màn hình khác lúc mở phần mềm",
- "size": 236186504,
- "sha256": "34838c1f7e4c9005b83d5b3b69e91a4044717358bf390a52cb3b7a079177a8cf",
+ "notes": "• Chưa kích hoạt bản quyền vẫn dùng được mọi chức năng (chỉ không xuất được video thành phẩm)\n• Cập nhật trực tuyến\n• Tab Bản quyền riêng, gỡ key có hiệu lực ngay\n• Kích hoạt / gia hạn / thu hồi bản quyền từ xa",
+ "size": 236155871,
+ "sha256": "6deba0a0af4ef97d3bdf0aab40a5f6748500cfc02055111e3a883a27ea7a78ea",
  "branch": "thvideo-ban",
  "parts": [
   {
-   "name": "THVideo-CaiDat-2.6.0.exe.p00",
+   "name": "THVideo-CaiDat-2.6.1.exe.p00",
    "size": 95000000
   },
   {
-   "name": "THVideo-CaiDat-2.6.0.exe.p01",
+   "name": "THVideo-CaiDat-2.6.1.exe.p01",
    "size": 95000000
   },
   {
-   "name": "THVideo-CaiDat-2.6.0.exe.p02",
-   "size": 46186504
+   "name": "THVideo-CaiDat-2.6.1.exe.p02",
+   "size": 46155871
   }
  ]
 }
