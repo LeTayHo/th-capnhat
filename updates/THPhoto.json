@@ -1,7 +1,7 @@
 {
  "ver": "4.5.2",
  "date": "27/12/2026",
- "notes": "• Nút Lưu / Xuất chuyển màu xám khi chưa có bản quyền, bấm vào sẽ hướng dẫn mua bản quyền\n• Có bản quyền hiện màu xanh lá, chưa có hiện màu đỏ\n• Cập nhật tự động có hộp hiện tiến độ, cập nhật xong báo màu xanh lá",
+ "notes": "",
  "size": 405139323,
  "sha256": "8e19ac9ca3f8c97ffdde1b48d646ba892b2e0de26938745d41c6cc38660fe1e5",
  "branch": "thphoto-ban",

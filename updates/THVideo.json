@@ -1,7 +1,7 @@
 {
  "ver": "2.6.3",
  "date": "27/12/2026",
- "notes": "• Nút Xuất chuyển màu xám khi chưa có bản quyền, bấm vào sẽ hướng dẫn mua bản quyền\n• Có bản quyền hiện màu xanh lá, chưa có hiện màu đỏ\n• Cập nhật tự động có hộp hiện tiến độ, cập nhật xong báo màu xanh lá",
+ "notes": "",
  "size": 236177546,
  "sha256": "71aac95a35443451e37ed8642b577fe8e6c0269635a7053ff9a7219c23a6bd75",
  "branch": "thvideo-ban",
