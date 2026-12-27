@@ -1,22 +1,22 @@
 {
- "ver": "2.6.1",
+ "ver": "2.6.2",
  "date": "27/12/2026",
- "notes": "• Chưa kích hoạt bản quyền vẫn dùng được mọi chức năng (chỉ không xuất được video thành phẩm)\n• Cập nhật trực tuyến\n• Tab Bản quyền riêng, gỡ key có hiệu lực ngay\n• Kích hoạt / gia hạn / thu hồi bản quyền từ xa",
- "size": 236155871,
- "sha256": "6deba0a0af4ef97d3bdf0aab40a5f6748500cfc02055111e3a883a27ea7a78ea",
+ "notes": "• Đã có bản quyền thì ẩn hết phần kích hoạt cho gọn\n• Kích hoạt trực tuyến là cách chính; nhập key gập lại\n• Chưa kích hoạt vẫn dùng được mọi chức năng (chỉ không xuất được video thành phẩm)\n• Cập nhật trực tuyến",
+ "size": 236176296,
+ "sha256": "a7623da010ba366ca607d9835e78020041c9a592e33338a304d207f806a5d3d7",
  "branch": "thvideo-ban",
  "parts": [
   {
-   "name": "THVideo-CaiDat-2.6.1.exe.p00",
+   "name": "THVideo-CaiDat-2.6.2.exe.p00",
    "size": 95000000
   },
   {
-   "name": "THVideo-CaiDat-2.6.1.exe.p01",
+   "name": "THVideo-CaiDat-2.6.2.exe.p01",
    "size": 95000000
   },
   {
-   "name": "THVideo-CaiDat-2.6.1.exe.p02",
-   "size": 46155871
+   "name": "THVideo-CaiDat-2.6.2.exe.p02",
+   "size": 46176296
   }
  ]
 }
