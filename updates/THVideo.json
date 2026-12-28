@@ -1,22 +1,22 @@
 {
- "ver": "2.6.17",
+ "ver": "2.6.18",
  "date": "28/12/2026",
  "notes": "",
- "size": 236193443,
- "sha256": "4fd03b5ef4ca9049f554c7b7f92ca0cfe3e5fb63911373e00c0e4ed43cb04121",
+ "size": 236197259,
+ "sha256": "52637ff0896ed75b391485a259fd48d5c1abab9b634dff544371328ca6c42c6d",
  "branch": "thvideo-ban",
  "parts": [
   {
-   "name": "THVideo-CaiDat-2.6.17.exe.p00",
+   "name": "THVideo-CaiDat-2.6.18.exe.p00",
    "size": 95000000
   },
   {
-   "name": "THVideo-CaiDat-2.6.17.exe.p01",
+   "name": "THVideo-CaiDat-2.6.18.exe.p01",
    "size": 95000000
   },
   {
-   "name": "THVideo-CaiDat-2.6.17.exe.p02",
-   "size": 46193443
+   "name": "THVideo-CaiDat-2.6.18.exe.p02",
+   "size": 46197259
   }
  ]
 }
